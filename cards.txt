@@ -1,0 +1,3 @@
+Who is the president of Uzbekistan?|Shavkat Mirziyoyev
+Who wrote this program?|Yusuf
+When is the team project due?|Next week
